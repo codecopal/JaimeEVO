@@ -1,0 +1,44 @@
+{
+    "cliente": "3 - DIEGO K ROJO",
+    "comanda": [
+        {
+            "id": "TURNOS_1",
+            "operacion": "TURNO",
+            "detalles": {
+                "sucursal": "Mun",
+                "quienVa": "aaaa",
+                "dni": "23231",
+                "fecha": "2025-12-12",
+                "hora": "10:00",
+                "importes": [
+                    {
+                        "tipoOperacion": "TRAE",
+                        "importe": "12,312.00",
+                        "moneda": "USD",
+                        "cheques": false,
+                        "cantidadCheques": ""
+                    },
+                    {
+                        "tipoOperacion": "RETIRA",
+                        "importe": "12,342.00",
+                        "moneda": "USD",
+                        "cheques": false,
+                        "cantidadCheques": ""
+                    }
+                ],
+                "cochera": {
+                    "patente": "23qw12",
+                    "ubicacion": "eqwd13"
+                },
+                "comisionista": "",
+                "clienteComisionista": "",
+                "cotizacionComisionista": "  ",
+                "observaciones": ""
+            }
+        }
+    ],
+    "impasse": {
+        "origen": "SALDO_EN_CUENTA",
+        "detalle": "-"
+    }
+}

@@ -1,0 +1,37 @@
+{
+    "operador": "SISTEMAS",
+    "cliente": "3 - DIEGO K",
+    "comanda": [
+        {
+            "operacion": "PP - DEPOSITO BANCARIO",
+            "detalles": {
+                "proveedor": "123 - HOSTEL JOEL CAMBOLOCHE",
+                "tipoOperacion": "TRANSFERENCIA",
+                "importe": "123,123.00",
+                "moneda": "USD",
+                "banco": "Galicia",
+                "condicionProveedor": "COBRAMOS",
+                "importeProveedor": "4,213.00",
+                "monedaProveedor": "LIB",
+                "condicionCliente": "PAGAMOS",
+                "importeCliente": "1,212.00",
+                "monedaCliente": "ARS",
+                "comisionista": "on",
+                "clienteComisionista": "14 - HUGO DE QUINDI",
+                "cotizacionComisionista": "12.00 porcentaje",
+                "diferenciaMercado": "12,312.00 nominal",
+                "semaforo": "ROJO",
+                "observaciones": "fwewerwer",
+                "imagenes": [
+                    {
+                        "id": 1,
+                        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALgAAACSCAYAAAD2BACXAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAjrSURBVHhe7d1RaBN5Hgfwb0qFFPYgeUseFjalghF9SLAPKduHZtmHS3HBiAeXoHDbKiyVA213QVvv4VAP2sR72NaHW3tCl8mBkggrzT6I9WGPVtijXVivkdVrFhRS2IMGFBJQ+N9//jNpY7aua+3q8rvvB9KZ+c38/zOZfpv8Jy0dj9JAJFSbOyUSiQEn0RhwEo0BJ9EYcBKNASfRGHASjQEn0RhwEo0BJ9EYcBKNASfRGHASjQEn0RhwEo0BJ9EYcBKNASfRGHASjQEn0RhwEo0BJ9EYcBKNASfRGHASjQEn0RhwEo0BJ9EYcBKNASfRGHASjQEn0TyLd77jP8AnsXiHBxKNQxQSjQEn0RhwEo0BJ9EYcBKNASfRGHASjQEn0RhwEo0BJ9EYcBKNASfRGHASjQEn0RhwEo0BJ9EYcBKNASfRGHASjQEn0RhwEo0BJ9EYcBKNASfRGHASjQEn0RhwEo0BJ9EYcBKNASfRGHASjQEn0RhwEo0BJ9EYcBKNASfRGHASjQEn0RhwEo0BJ9EYcBKNASfRGHASjQEn0RhwEo0BJ9EYcBKNASfRGHASjQEn0RhwEo0BJ9G2HvDHRQz6PfCEz6Hkloh+bV7tFdyrHz6fmRD9GnmU5s7/sr6ZRv/RMayl5jF/IuQWiX5Zr28M/mAOxX+tovrUXSZ6Ddo8Hg/83WlM3a66Je16GnZ998QCFiYOIrhDj7X1cjA5jdJ6QItI65pnbxZlt1K9PYV0t99s6/R7Dku6Xjyilz/ImW1Kn3S6fTutVm9ln2nTsfMgso1jscf5QV3v3tgH0ctos8ZTCH6Tw/FYHNm7btVVPp9E8lYY2b9nkOzSYbw2iP4/P+eS8uE0DsaOI1eNIzOTR34mg3i1jIpeFf2jXv44ZjYL/H4S+St5TO4PmuXFzzMoR8Zg6Vr+4gCC9wsYiQ0g99isdlTraPrxI/r57DG4mhtS+kJR4fCsWVRfpOxxucJ+S605FaXuZVTYrvVdUhVTmFUpe3lPRq3Yi8UB0yZwYl7VzHrtiTu1uX2Gx83WG5q30RZPBfR2XjX0lVsgegXOGLwvgaQ9XSo9MxQI98bgc+fRFUbEnv5QRc0UWrw/hFH7Vf6vPejwR5GeKKL8M8bb9e+LyJ5M471wEEG/B9G/rNpVrK0564lexfZdZLZHcLZUw3Ixg9Q7JeQ+6UdnMI3iT40t7mfRs7MfI9frSJyewvSNFcyf0u8TRNvECfjtOczpibc3gi1/gFevo97uRfi3w7CWali5oMfc1RyyV+1X5M2Vr02bi9DUhTyGDyeR2BfC2kP+2oi2T1tuIo3dvVmstscxeTrulrfgxnGEekcwdbWAwtUpnLu4oIs+RPYGnPXBEOy50vlBjH2exdjlMjp8zoVm7vwIcrrd1LEoBq43/dqIn6LQq/OqUN+wyj9wR+W2TS8IWy4qW5eXJlW8y+tcnOqHtyuuhgvO5ahjTd08EXEuZvU+kzN63ZOKsg6H1muREzfV/HjYtE99oZs8mlUDAb2u66xadDoheike+4sOFJFIr+83mURvAANOojHgJBoDTqIx4CQaA06iMeAkGgNOojHgJBoDTqIx4CQaA06iMeAkmuef//4P/5qQxOKfy5JoHKKQaAw4icaAk2gMOInGgJNoDDiJxoCTaAw4icaAk2gMOInGgJNoDDiJxoCTaAw4icaAk2gMOInGgJNoDDiJxoCTaAw4icaAk2jbGvDyxG54PB6kr7uF/1tlZPd69LlIo+hW6M3gKziJxoCTaAw4iWYCXr+bw0i8Ex16/GyPoT3+KAavPf8e80a9hOkjUbdNBzqP5FB+6q5r9t8FZJMbffu7B1F46K7bxPo4/pruPxl0jmdHEOl/6OOp2n1t1A5+1nJf+5/c18a4+NxnBxHcoef3Nm4RXkf56iCiwQ6nb/18gr/LwZyBxyXkTr6Hzg6nT88OP6LHClhteq71O9NIR9y2HZ36WMu6xx+r3y/86DynP11A1V2P+1Po0cfl/7C4aXvaAvtft62Mx1R4/6iavJJX+ZlRFffZt9YOqdFv7bWbqahLfc4tuwPvDut2k2r43YBZth/mNty2tVmVsvsKJNToTFPfvgE1+8jdpsWKeytvny+s4mcsZZ1JqIDpN6wi+7wqfHRS5S8OqJCpNR3jC/e1ojJ77Db6se+sWq6ZVlpNzR51j32XbntRt704rOIHJp1blN/LqFijfsVSo+/7zLahM8umtXpwScXNsQRU7IR9bMMqZt9+3NRSatbZSqlSRkXsWntYpcYtfXwZldrlbBcZd/u6N6li7fq5H8rrM0zbwQRcPTFf19VyCXPi4397zmn+etQJ3X5Lrbkl+1701n7nG9YI+PKZkF6Oqcmm++A3+k7k1hP2jEbAAx/PuxWlFk+5ATxg6Tg6Gts1jvHF+2oEPKBGv3bWG9+OOj8s+zJqueU8GK21R5ZK2Nv3XTIhbBxbIrdxJtSau816wGvKOmAv6x/I5n0/uamGvO52m+2bXpkzBq8uYfpPg+jvDiKo36Y7Us6HW5VqzUxblb8qmrfv1B9S8DklzYdYb9idt5VR/NIeACzg+NvuW7J+NPouP6yY6fPEe2PunO7Z7zfTxKEkvGZOR2WXfj3UnGN8mX3F0bPPndVWFxbMMCVxcgjhdqf2rCqWLo9h8IMogm8H0fEb96O/H6qo6ZZzN8yZwMChjTMBXwzxPe68MYe5a3qyawDppn2jPa6fkz2zhNL3pkLbrA2Pixjcqcfcny4j/OEUpnKLqMwk3dXP8dQdIW4aiCZmsySsSgWVlsf8R/p18yX53mrEexNb3Fet6oTf592s7zqKx0KI6vOy3DWAqQsWFiuW3ksT91R4X3Qu6I1owy0L0/oqJ3zaQuajJJJ9YdRWWy7eWoT29Jhp4cs5M3WsolhobhdCT58dmiJmF7wIBALPPHxvOVttj63vKxSLm3eF3OXcxsXeujlYl3V1zxisC0NIHooj/LiCjWcZQrjbnhZQvGUKjodF5O+480YUsT49uWuhcNepGE8X9DuAnnrjiLzjlGg7Af8DWJ7X8oVLNCoAAAAASUVORK5CYII="
+                    }
+                ]
+            }
+        }
+    ],
+    "impasse": {
+        "origen": "SALDO_EN_CUENTA"
+    }
+}

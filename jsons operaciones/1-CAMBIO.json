@@ -1,0 +1,45 @@
+{
+    "cliente": "10 - SUNSHINE",
+    "comanda": [
+        {
+            "id": "CAMBIO_6",
+            "operacion": "CAMBIO",
+            "detalles": {
+                "tipo": "COMPRA",
+                "importe": "1,000.00",
+                "monedaA": "USD",
+                "cotizacion": "1,200.00",
+                "cantidad": "1.200.000,00",
+                "monedaB": "ARS",
+                "comisionista": "on",
+                "clienteComisionista": "5 - GUIDO SEBI",
+                "cotizacionComisionista": "34.00 porcentaje ",
+                "diferenciaMercado": "1.00 nominal",
+                "btnSemaforo": "ROJO",
+                "observacion": "Compra Cambio\n "
+            }
+        },
+        {
+            "id": "CAMBIO_1",
+            "operacion": "CAMBIO",
+            "detalles": {
+                "tipo": "VENTA",
+                "importe": "1,000.00",
+                "monedaA": "ARS",
+                "cotizacion": "0.50000",
+                "cantidad": "500,00",
+                "monedaB": "USD",
+                "comisionista": "on",
+                "clienteComisionista": "5 - GUIDO SEBI",
+                "cotizacionComisionista": "3.00 nominal ",
+                "diferenciaMercado": "023.00 nominal",
+                "btnSemaforo": "AMARILLO",
+                "observacion": "Venta cambio"
+            }
+        }
+    ],
+    "impasse": {
+        "origen": "OPERACION_DE_CAMBIO",
+        "detalle": "-"
+    }
+}

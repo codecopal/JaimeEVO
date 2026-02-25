@@ -1,0 +1,27 @@
+{
+    "operador": "SISTEMAS",
+    "cliente": "3 - DIEGO K",
+    "comanda": [
+        {
+            "operacion": "PP - CRUCE ENTRE CLIENTES",
+            "detalles": {
+                "importe": "123,123.00",
+                "moneda": "EUR",
+                "tipoAcredita": "PAGAMOS",
+                "acredita": "210 - FELIZA DE AVELLANEDA",
+                "comisionA": "12,312.00",
+                "tipoDebita": "COBRAMOS",
+                "debita": "1124 - EZEQUIEL ZENIUCA",
+                "comisionB": "123,123.00",
+                "clienteComisionista": "1240 - ROBERTO MENKES",
+                "cotizacionComisionista": "124,123.00",
+                "diferenciaMercado": "123,123.00",
+                "semaforo": "AMARILLO",
+                "observaciones": "qwartwqetwrq"
+            }
+        }
+    ],
+    "impasse": {
+        "origen": "SALDO_EN_CUENTA"
+    }
+}

@@ -1,0 +1,36 @@
+{
+    "operador": "SISTEMAS",
+    "cliente": "15 - ESTEBAN K",
+    "comanda": [
+        {
+            "operacion": "TRANSFERENCIA NACIONAL",
+            "detalles": {
+                "tipo": "ENVIO",
+                "importe": "21,345,123.00",
+                "monedaA": "ARS",
+                "comision": "12,412.00 nominal",
+                "comisionFija": "23.00 porcentaje",
+                "monedaB": "ARS",
+                "comisionista": "on",
+                "clienteComisionista": "6 - LIO",
+                "cotizacionComisionista": "213,142.00 nominal",
+                "diferenciaMercado": "5.00 porcentaje",
+                "btnSemaforo": "ROJO",
+                "observacion": "qefqewf",
+                "imagenes": [
+                    {
+                        "id": 1,
+                        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEoAAABTCAYAAAA4CZEiAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAObSURBVHhe7ZtPSxtBGIdf/RqKYMCSSCGfQBFED6sRRMFjyckeIoUGBfMBFFoUhICKh+BRqBeNC/4DMZ9AKGkwGiHooVDoVb1sZ3dnk+zG6C8YocTfAy9md2Zndp/MzDsr2mEphLxIp/5JXoCiQCgKhKJAKAqEokAoCoSiQCgKhKJAKAqEokAoCoSiQCgKhKJAKAqEokAoCqTj95+//J05QMf9wyNFAXDqgVAUCEWBUBQIRYFQFAhFgVAUCEWBwKJuMzMS+bgo5/r4vQGKysnaisiCuSyD+sx7A3rXO09FZa3PlN14lz7z/uBLMUinu/ZE3Zjelltd4JKTea/MiSfWqPK2TNXUmcrkJDNt/7zTFWwC7QT6sUdsJJXT66BXr74vf3lU5s90gcOd02+1fEYyZV3UCnqTp5Y9qu4fTq25vog1tnGjjx+tq42ktV50P9txlIxYvbEt60of3xe3rDF1zdxhoI6vHbfdujo17dRfc2Otx9S5yr3Z9zL5bN9OG776/nt/bchRzUHdzQTjMKkeKGl51wRvzg33Ib2HdtoM1nEecrLyIEFxTvj6smVX63tR7d/f51tEZ0iPrEb4hnvC1Gdt7uT6UmR8dEAfP02pWBDZS9RMCRXGquR1eYUPIenWH+sol6QkBflm1LShYnZPl0uXxBOG5FcMdf5ttjDPbA/cdWXkwJDjnxfyy460ocuaoz9putf7YkfiPboChCGbdW2oWNJf1NCyc3ycLMmsI7K1whqLOjMla9/cj0+Nv2lF9iinP3mUJK8GkUeoLyz5g5NAkmiSnpCExJR93+L9NN3xHSUsLeNgfZTGokJh6VcPfV3JHGqE+aaeO9ztaVWbfc5TCSW4SvewIf2FVfkSzIIqy+EMSGxCfSkJ/yi5zSzqzKYyXiqYsas4WbUuozdHY1E9n2QtKTXrgimx4NSzh7s6l014daKyP2rKQliX26h2ds2vIs764dVLS//n59e2IINLF7I5Yepp5cZI0ahO38tVGamUJUTSF/J9SJe1gDfYcNr7GSVvrL128uC7XhOUTyRbCMv4cHu97rxO1Nli/Q7cTv0TiSYz2v/P66ae/foS3BNNpKspu43gSzFI69eoNoWiQCgKhKJAKAqEf0gGwv9SB+HUA6EoEIoCoSgQigKhKBCKAqEoEIoCoSgQigKhKBCKAqEoEIoCoSgQigKhKBCKAqEoEIoCoSgQigKhKBCKAqEoEIoCoSgIkX/YD/1Q0SEnlAAAAABJRU5ErkJggg=="
+                    },
+                    {
+                        "id": 2,
+                        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEoAAABTCAYAAAA4CZEiAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAObSURBVHhe7ZtPSxtBGIdf/RqKYMCSSCGfQBFED6sRRMFjyckeIoUGBfMBFFoUhICKh+BRqBeNC/4DMZ9AKGkwGiHooVDoVb1sZ3dnk+zG6C8YocTfAy9md2Zndp/MzDsr2mEphLxIp/5JXoCiQCgKhKJAKAqEokAoCoSiQCgKhKJAKAqEokAoCoSiQCgKhKJAKAqEokAoCqTj95+//J05QMf9wyNFAXDqgVAUCEWBUBQIRYFQFAhFgVAUCEWBwKJuMzMS+bgo5/r4vQGKysnaisiCuSyD+sx7A3rXO09FZa3PlN14lz7z/uBLMUinu/ZE3Zjelltd4JKTea/MiSfWqPK2TNXUmcrkJDNt/7zTFWwC7QT6sUdsJJXT66BXr74vf3lU5s90gcOd02+1fEYyZV3UCnqTp5Y9qu4fTq25vog1tnGjjx+tq42ktV50P9txlIxYvbEt60of3xe3rDF1zdxhoI6vHbfdujo17dRfc2Otx9S5yr3Z9zL5bN9OG776/nt/bchRzUHdzQTjMKkeKGl51wRvzg33Ib2HdtoM1nEecrLyIEFxTvj6smVX63tR7d/f51tEZ0iPrEb4hnvC1Gdt7uT6UmR8dEAfP02pWBDZS9RMCRXGquR1eYUPIenWH+sol6QkBflm1LShYnZPl0uXxBOG5FcMdf5ttjDPbA/cdWXkwJDjnxfyy460ocuaoz9putf7YkfiPboChCGbdW2oWNJf1NCyc3ycLMmsI7K1whqLOjMla9/cj0+Nv2lF9iinP3mUJK8GkUeoLyz5g5NAkmiSnpCExJR93+L9NN3xHSUsLeNgfZTGokJh6VcPfV3JHGqE+aaeO9ztaVWbfc5TCSW4SvewIf2FVfkSzIIqy+EMSGxCfSkJ/yi5zSzqzKYyXiqYsas4WbUuozdHY1E9n2QtKTXrgimx4NSzh7s6l014daKyP2rKQliX26h2ds2vIs764dVLS//n59e2IINLF7I5Yepp5cZI0ahO38tVGamUJUTSF/J9SJe1gDfYcNr7GSVvrL128uC7XhOUTyRbCMv4cHu97rxO1Nli/Q7cTv0TiSYz2v/P66ae/foS3BNNpKspu43gSzFI69eoNoWiQCgKhKJAKAqEf0gGwv9SB+HUA6EoEIoCoSgQigKhKBCKAqEoEIoCoSgQigKhKBCKAqEoEIoCoSgQigKhKBCKAqEoEIoCoSgQigKhKBCKAqEoEIoCoSgIkX/YD/1Q0SEnlAAAAABJRU5ErkJggg=="
+                    }
+                ]
+            }
+        }
+    ],
+    "impasse": {
+        "origen": "CREDITO"
+    }
+}

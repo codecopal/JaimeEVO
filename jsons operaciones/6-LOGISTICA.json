@@ -1,0 +1,30 @@
+{
+    "operador": "SISTEMAS",
+    "cliente": "112 - ADRIAN F",
+    "comanda": [
+        {
+            "operacion": "LOGISTICA",
+            "detalles": {
+                "direccion": "AVENIDA 123",
+                "franjaHoraria": "12 A 12",
+                "deParteDe": "JUAN",
+                "preguntarPor": "PEDRO",
+                "tieneCochera": "No",
+                "importes": [
+                    {
+                        "tipoOperacion": "BUSCAMOS",
+                        "importe": "12,312.00",
+                        "moneda": "USD"
+                    }
+                ],
+                "comisionista": "on",
+                "clienteComisionista": "2 - GILAD",
+                "cotizacionComisionista": "12.00 porcentaje",
+                "observaciones": "124eqdfas"
+            }
+        }
+    ],
+    "impasse": {
+        "origen": "SALDO_EN_CUENTA"
+    }
+}

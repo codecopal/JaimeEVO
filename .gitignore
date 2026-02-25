@@ -1,0 +1,28 @@
+# Imágenes temporales
+back/img_dir/*.png
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Base de datos local (repo root = back/)
+tools_db/jaime.db
+tools_db/jaime_staging.db
+tools_db/jaime_demo.db
+
+# Archivos de entorno - NO subir credenciales
+.env
+.env.*
+!.env.example
+
+# credenciales GCP / service accounts
+**/*service-account*.json
+**/*ServiceAccount*.json
+**/staging_routes/**/**/*.json
+staging_routes/SA/
+
+# DBs grandes / locales
+*.db
+tools_db/
+conexion/tools_db/
+procesos/tools_db/

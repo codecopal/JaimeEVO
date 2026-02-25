@@ -1,0 +1,35 @@
+{
+    "operador": "SISTEMAS",
+    "cliente": "4 - ARI WARNES",
+    "comanda": [
+        {
+            "operacion": "TRANSFERENCIA INTERNACIONAL",
+            "detalles": {
+                "tipoOperacion": "ENVIO",
+                "origenFondos": "UNICORN",
+                "importe": "124.00",
+                "moneda": "USD",
+                "comision": "2 porcentaje",
+                "cobramosPagamos": "PAGAMOS",
+                "ordenante": "152312",
+                "beneficiario": "",
+                "destino": "",
+                "comisionista": "on",
+                "clienteComisionista": "3 - DIEGO K",
+                "cotizacionComisionista": "23,124.00 nominal",
+                "diferenciaMercado": "241,213.00 nominal",
+                "semaforo": "VERDE",
+                "observaciones": "qewfwefv",
+                "imagenes": [
+                    {
+                        "id": 1,
+                        "src": "data:image/png;base64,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"
+                    }
+                ]
+            }
+        }
+    ],
+    "impasse": {
+        "origen": "SALDO_EN_CUENTA"
+    }
+}

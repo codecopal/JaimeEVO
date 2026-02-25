@@ -1,0 +1,20 @@
+{
+    "operador": "SISTEMAS",
+    "cliente": "3 - DIEGO K",
+    "comanda": [
+        {
+            "operacion": "RETIRO INTERNO",
+            "detalles": {
+                "tipo": "TRAE",
+                "importe": "123.00",
+                "monedaA": "USD",
+                "liquidador": "Juan",
+                "sede": "ESMERALDA",
+                "observacion": "observacion retiro interno"
+            }
+        }
+    ],
+    "impasse": {
+        "origen": "SALDO_EN_CUENTA"
+    }
+}

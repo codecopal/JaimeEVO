@@ -1,0 +1,32 @@
+{
+    "operador": "SISTEMAS",
+    "cliente": "3 - DIEGO K",
+    "comanda": [
+        {
+            "operacion": "PP - EFECTIVO",
+            "detalles": {
+                "proveedor": "5 - GUIDO SEBI",
+                "tipoOperacion": "PAGO",
+                "importe": "213.00",
+                "moneda": "USD",
+                "condicionProveedor": "COBRAMOS",
+                "importeProveedor": "412,312.00",
+                "monedaProveedor": "ARS",
+                "quienVa": "pedro",
+                "hora": "12:20",
+                "condicionCliente": "PAGAMOS",
+                "importeCliente": "1,212.00",
+                "monedaCliente": "EUR",
+                "comisionista": "on",
+                "clienteComisionista": "5 - GUIDO SEBI",
+                "cotizacionComisionista": "2.00 porcentaje",
+                "diferenciaMercado": "24.00 nominal",
+                "semaforo": "VERDE",
+                "observaciones": "weqfaewfw"
+            }
+        }
+    ],
+    "impasse": {
+        "origen": "SALDO_EN_CUENTA"
+    }
+}

@@ -1,0 +1,39 @@
+{
+    "operador": "SISTEMAS",
+    "cliente": "14 - HUGO DE QUINDI",
+    "comanda": [
+        {
+            "operacion": "PP - TRANSFERENCIA",
+            "detalles": {
+                "tipoOperacion": "RECIBO",
+                "proveedor": "6 - LIO",
+                "importe": "123,124.00",
+                "moneda": "USD",
+                "condicionProveedor": "COBRAMOS",
+                "importeProveedor": "2,132.00",
+                "monedaProveedor": "ARS",
+                "condicionCliente": "PAGAMOS",
+                "importeCliente": "12,321.00",
+                "monedaCliente": "USD",
+                "beneficiario": "",
+                "ordenante": "",
+                "destino": "",
+                "comisionista": "on",
+                "clienteComisionista": "4 - ARI WARNES",
+                "cotizacionComisionista": "2.00 porcentaje",
+                "diferenciaMercado": "4,123.00 nominal",
+                "semaforo": "VERDE",
+                "observaciones": "wwetfwer",
+                "imagenes": [
+                    {
+                        "id": 1,
+                        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAARQAAACoCAYAAAAhDxHDAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAz6SURBVHhe7d1vaFzXmcfxZ1K5O3LtZoYt2xE4kDFO8Whl2BlsyIj4hcbkxao4EBn3xQwONFINu5OGTaQUUin7oiQU7FELreRAKxFIGS04aAIxUl6EKsumSIYW+UW1VqiLteAGaeu0kis1ViMlZ8+5cySPFdnx4kejP/l+YHTvfe65Z+5A7i/3nCuPQsYSAFDwgF8CwH0jUACoIVAAqCFQAKghUACoIVAAqCFQAKghUACoIVAAqCFQAKghUACoIVAAqCFQAKghUACoIVAAqCFQAKghUACoIVAAqCFQAKghUACoIVAAqCFQAKghUACoIVAAqCFQAKghUACoIVAAqCFQAKghUACoIVAAqCFQAKghUACoIVAAqCFQAKghUACoIVAAqCFQAKghULaYqbP1EgqFJHfBF4BtZOcFyu+7pd5ekO6iDKV7ZcaXbzcjvWnfJpSTYV8FcH929h3KxW7pmfDrlSZ6pPuiXwegZucGSkNCEjIl/QOXfOGWsZ912z12/0FfAKBi5wZKMi/5R+3g5sf9MrLsa87yiBR/vijhf8lLrsbXKiz+viQdmf1SuzJsiqYk99MxmfP7xQ6Qcq5+qFvG7B3QiYd8u4dOSP/7vonn+mo7EvVDq1rZ32KPudWRbTAp/U+l/HvZ/U8NyFTluToLkzLw/DHZX+vfZ1dUUqdLMrO2HbAVmJ3mSsEk7MeSU0Pm5kCLcR+xZeCm32l8LW46f3vVFBpsO8maIb/PTBZM0h1bkzDZM0Uz+HrBZA+6NmKSZy77RkMm69qEIya2r9l0vl40hZPxoI083GlWWq32dbDV9JwfNIPnWk3cbR8umKtBg2nT11TuO/ZYu23TY9ofi5X7sa/sW0Gj4POkD9r3OWf7OF80nY9Hgv3xl1bfCdgydnSgmKVfmnzYrj/aYy9fZ9r0PLqyvTZQbprik27bhs2vg0LZSh+u3ZIr+ECRZlOcDVpYK31lTF/wRr6vcN78MjimbPxFFxixcv+/7jQx18/xolntxq4Vj7t+KgKl4vjAfNE0u+Oa+vxnAraOnT0pW5OR/Av2vmBlctZPxrY82yr2Yl5jREbetIuDrZI7XK4EbB/NJ93KJZn8n6BS1pCRdMSvS1wS9nZEZFrmFtzS97XYK8d2+aGKfaV+6J45zcjUtMjUe8PBE6jst7Oy2o1dSx+1cXibObn0Wpe0PZGSuofqpHavfyp1fU5uBvuBrWNnB4qVON0u6WBydkxGznXLVDgv+ZNhv3fjBBf7wU4ZnZ6W6TWv3sftvuVF18IGVnmxvkUZPh2X1NO9cvlAq/T+qCjj00Vp8XuBrWbHB4rsa5VnnnSTs81y4tVFib+Ql8y6F3FK0k128X5RSpWTq8s2iN6xy3BGkg+XS58vJZmgr5KMzMUkFrv9FbF5Fm9oDFqW3h4JlmUzMlya9OvOiBRfm7N3Q11S/FFeWk5mJLEwLZUtgK1k5weKhCX73byEF+fs4CEu2W+tHVKsiEnrD9rtz0npOlQvubMDUvpFt+QONUq3HZtkznXdIYjWE5PcC612AFPR1xsl6f33b0rqWf9rdI+3St6OdRZfPSb7v9UtA2/0Skc6ad+rcjAWlai7mZooSMfZkj2fLvnmyYIdWAFblJ9L2TkqJ2VXXTadD9va6uSss85THmt2rMdkD5efpLhX+EDGtJcqpz/9pGzDytOasqFTrn3CFK74gjU73GkyB8K3+oolTXag4qhrg6b1n/z+mphpOTNqRs8kgu2VSdnZMdtHpHy87GsxfZOD674/sBWE3A/7HysA3LcvwJAHQLUQKADUECgA1BAoANQQKADUECgA1BAoANQQKADUECgA1BAoANQQKADUECgA1BAoANSExid+p/KvjR8IheSre78iX/9aVHbXbvw3ot2LG/MLsvDRoiwtLbuvafBVABtF7esLPvnkU5m9MS8fzFyXR+L7NjVUlpaX5Y9/mpMv19TI3j275e++vCv4TlcAG0v9+1A+/PMNmf/rRxJ/qM5Xqu+D//1Q9uwOy4N79/gKgGpQn0OJPrhX/jL/V79VfW6Y4+5MCBOg+tQD5UtfekA+3cT5Cjdn4oY5AKpvxz3lcROwbs4EQPXtuEBxU0JMwAKbg99DAaCGQAGghkABoIZAAaCGQAGghkABoIZAAaCGQAGghkABoIZAAaCGQAGghkABoIZAAaCGQAGghkABoIZAAaCGQLGu9Z2Q/d/4nvxnsPVf8m/fqJfjfX8Itm7fB+BuCBQAatT/jIZz6b+vSPIfH/Fb1TV1bXpT/4QH8EXGHQoANQQKADUECgA1BAoANQQKADUECgA1Oy5Q3F8N3IAn4QDuwY4LlF27auRvHy/5LQDVpB4on3zyqTywiX9beM/usMwvfOS3AFSTeqDM3piXr+79it+qvgf37pGPl5flxvyCrwCoFrVAcXcmH/75hnwwc12+/rWor26Of/j7iCx8tCjX/zQni3/7mDkVoEpC4xO/U7na3DDH3Zm4MNldG/bVzeXuUlywLC0tEypAFWzIPw4E8MW0457yANg8BAoANQQKADUECgA1BAoANQQKADUECgA1BAoANQQKADUECgA1BAoANQQKADUECgA1BAoANQQKADUECgA1BAoANQQKADUECgA1BAoANQQKADUECgA1BAoANQQKADUECgA1BAoANQQKADUECgA1BAoANQQKADUECgA1BAoANQQKADUECgA1BAoANQQKADUECgA1BAoANQQKADUECgA1BAoANQQKADUECgA1BAoANQQKADUECgA1BAoANQQKADUECnBfpqT7UEhCoZwMr1R+nLLbITnx5qKv3MXCsLRF7fGJV2TSl263KMNPRyUUtf3P+dIWRqBgm1uUqbe7JXekTmrtRewu5FCoVuqOvCKXfIuqqwnbHzGJusW9cO0ikWDxGb/qkNxrIvkLRWmO+NoWFjKWXwe2l+VJ6W9ulLZ33P+6wxJvapHMgVqRmXEZei8l/bN90lxuuYHcHcp+6ZjIypCxF72vqli+JF2PpGT4Xy/L+AsJX9zaCBRsW2PPRqXxp3MSebJPxgdaJX6vdwSqNjBQtiGGPNieZvqly4aJNLwso+c/J0w+HJPep1IS3eWHRLX75djzJZlZ9vutqbP1wb7cmzNSOp3yw6daST0/IpVTF4sT/ZJL1q72k/uPKTvout1qXxd8wbHn0N1Sf+scovXSddHtGJac2z7UbaNphR3GvdEhxx7x72Nf0SM56b1YcSYXckG9/uyYjJ09IXW+37qWfplc+VxufqbO1o9U9r3B3B0KsO2Usu7O2mR+Nu0LdzA7ZLIRsW1jJv1cjxk832PaH4sFx0ZODZlZ3+zqmUS5FomZxHdsu3PtJh0cJ6Zl4Ga50bU+k7Hbq325NrFyG5GsGSq3Wu0r+5YvXOkx6Rp/3HcKpni+aAqnkiY/7Hba83PHNxTM1aCxMZfPJMt9HsyawuuDpngmaxLB8UlTmPSN3ip//rA939g/d5ri6wXTcsC1ERN/6XK5zfyQaXXnd+BlM16ubDgCBdvSZy7aO7j8Ujxo1zywEh3OtOl51F18CVO4Uq6s9Bd/seLSW7lovzsabI6/WA6i2/qaLRo7zLH1OwXKTVN80u2P2O3Kc1ixJlDmi6bFbT/cacaXggZlI3ljb8KM2BAM+HOT48XVUDRXCibhak199hNuDoY82JZqI3XBcm7hbo9mp2T4bXezn5XWk5WPSGLS3OImOSdlfM2z2nQ66desREpcq8W5WftzSkbembHLNX1F0pJp8OvruiSjb9tFLC8dx+/hMc17I1Kyi8TpnCRryqVAU7PYoLHdTd42fEkcTctqrwcSEpz99Tm5GRSqj0DBthRLpm0siAz/vCjuMq8Kn13hygv9c83KrDsuUrv+Y+EdhkDB9nT4GXm5yS7fbZPm74/JXMUE6y1xaUy7y7gkgxcqp1bnZORdd2uSlsaKG5K7i0viiFuWZPjdoFD2h2EZnPDr60pJxp3n+/1S/E25clc2KDN2MTlQujW56lwckRG7CB9N2jPZuggUbFMxaS0NSdbe71/6YaNEa6OSeqJN2k63SS5TL3XRtuA3V9Pf65FMzaIM2CFO4/O9UnqjVzqOJqTNDkNiz3VLfl+5t3vR/HTeDi8WpTezX06cHZDSqx3SeKRbZtyt0h3Z8/yBO25KXjlSt3oOXU+k5Bk3FFor1iovP2c7nOiS+kM56f5FSQbO5qT+qH2fmoz0fN/FzT3iKQ/w/3Tzqhl8LmMS/olM8IrETPJUcfWpibk2aNqb4uVJzWB/0mR/MnprMtNad5J3ZZJzZSLUmi61mmTY97OvxRTGRk2hwW3f5SmPNTvWY7KHI+Xj7CtysMX0BRPCn33KY1ub0Z9kTXL1M4VNvKndDF7zux0/KZs4c+uoz07wVv8pT8j9sCcGAPeNIQ8ANQQKADUECgA1BAoAJSL/BxdZBuW6StfEAAAAAElFTkSuQmCC"
+                    }
+                ]
+            }
+        }
+    ],
+    "impasse": {
+        "origen": "SALDO_EN_CUENTA"
+    }
+}

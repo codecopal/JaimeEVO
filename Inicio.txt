@@ -1,0 +1,7 @@
+ngrok http --url=sibylic-unthroatily-londyn.ngrok-free.dev 80
+
+
+PYTHON MAIN.PY
+
+set PYTHONPATH=C:\Users\mesaza\Documents\Desarrollo\Nexo\eniac\back
+python api.py

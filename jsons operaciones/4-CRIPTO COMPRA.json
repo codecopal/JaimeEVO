@@ -1,0 +1,28 @@
+{
+    "operador": "SISTEMAS",
+    "cliente": "3 - DIEGO K",
+    "comanda": [
+        {
+            "operacion": "CRIPTO",
+            "detalles": {
+                "tipo": "COMPRA",
+                "importe": "12,312.00",
+                "monedaA": "USDC",
+                "cantidad": "1,231.00",
+                "monedaB": "USD",
+                "comision": "1100.00",
+                "comisionista": "on",
+                "clienteComisionista": "1123 - OPEN BKT (ARA)",
+                "cotizacionComisionista": "223.00 porcentaje",
+                "diferenciaMercado": "213.00 nominal",
+                "btnSemaforo": "ROJO",
+                "observacion": "13rfrewfq",
+                "imagenes": [],
+                "wallet": "2123fweda"
+            }
+        }
+    ],
+    "impasse": {
+        "origen": "SALDO_EN_CUENTA"
+    }
+}

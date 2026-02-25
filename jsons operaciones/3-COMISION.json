@@ -1,0 +1,18 @@
+{
+    "operador": "SISTEMAS",
+    "cliente": "3 - DIEGO K",
+    "comanda": [
+        {
+            "operacion": "COMISION",
+            "detalles": {
+                "tipo": "PERDIDA",
+                "importe": "12,312.00",
+                "monedaA": "ARS",
+                "observacion": "rdfqewfwe"
+            }
+        }
+    ],
+    "impasse": {
+        "origen": "SALDO_EN_FONDO"
+    }
+}

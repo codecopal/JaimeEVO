@@ -1,0 +1,33 @@
+{
+    "operador": "SISTEMAS",
+    "cliente": "4 - ARI WARNES",
+    "comanda": [
+        {
+            "operacion": "CHEQUES",
+            "detalles": {
+                "tipoOperacion": "COMPRA",
+                "gestionPecho": "GESTION",
+                "importe": "12,312.00",
+                "moneda": "USD",
+                "comision": "12.00 porcentaje",
+                "tasa": "321,312.00",
+                "pagoCobro": "COBRAMOS",
+                "comisionista": "on",
+                "clienteComisionista": "123",
+                "cotizacionComisionista": "412.00 porcentaje",
+                "diferenciaMercado": "12,412.00 nominal",
+                "semaforo": "ROJO",
+                "observaciones": "qDQWERW",
+                "imagenes": [
+                    {
+                        "id": 1,
+                        "src": "data:image/png;base64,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"
+                    }
+                ]
+            }
+        }
+    ],
+    "impasse": {
+        "origen": "SALDO_EN_CUENTA"
+    }
+}
