@@ -1089,7 +1089,7 @@ def procesar_aprobacion(data_json, adonde, comentario_cc, comentario_grupo):
             )
 
 
-def procesar_desaprobacion(data_json, comentario_cc):
+#def procesar_desaprobacion(data_json, comentario_cc):
     pass  # Código deshabilitado debajo
     # operador = data_json["operador"]
     # cuenta_cliente = data_json["cliente"]
