@@ -23,6 +23,7 @@ from staging_routes.config import (
     STATS_ID,
     ALERTA_CUENTA_CORRIENTE_NUEVA_OPERACION,
     NOTIFICACIONES_CC_GROUP_ID,
+    MONITOREO_ERRORES_GROUP_ID,
 )
 
 #Telegram API keys
@@ -92,8 +93,8 @@ alerta_cuenta_corriente_nueva_operacion = ALERTA_CUENTA_CORRIENTE_NUEVA_OPERACIO
 # ID del grupo NOTIFICACIONES CC (sin espacios); el bot debe ser miembro del grupo
 notificaciones_cc_group_id = (NOTIFICACIONES_CC_GROUP_ID or "").strip()
 
-# Monitoreo de errores (staging: -5105182825)
-monitoreo_errores_group_id = '-5105182825'
+# Monitoreo de errores (configurable por .env)
+monitoreo_errores_group_id = (MONITOREO_ERRORES_GROUP_ID or "").strip() or "-5105182825"
 
 
 bot = telebot.TeleBot(token)

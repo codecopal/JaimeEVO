@@ -121,12 +121,16 @@ def modificar_spreadsheet_aprobaciones(range,value,sheet_aprobaciones=sheet_apro
     page_aprobaciones.update(range,[value])
 
 
-def enviar_notificacion_resolucion_cc(protocolo: str, datos: dict) -> None:
+def enviar_notificacion_resolucion_cc(
+    protocolo: str,
+    datos: dict,
+    contenido_col_L: str = "",
+    comentario_cc: str = "",
+) -> None:
     """
     Envía al grupo NOTIFICACIONES CC un mensaje con el resultado de la resolución
-    (aprobado / desaprobado / cancelado) con el ícono correspondiente.
+    (aprobado / desaprobado / cancelado), datos de la columna L y comentario CC (columna Q).
     No hace nada si NOTIFICACIONES_CC_GROUP_ID no está configurado en .env.
-    El bot debe ser miembro del grupo para que Telegram acepte el envío.
     """
     from staging_routes.tgrm_routes import bot, notificaciones_cc_group_id
 
@@ -149,13 +153,19 @@ def enviar_notificacion_resolucion_cc(protocolo: str, datos: dict) -> None:
     else:
         return
 
-    mensaje = f"{icono} {estado}\nOperador: {operador} | Cliente: {cliente}"
+    mensaje = (
+        f"{icono} {estado}\n"
+        f"Operador: {operador} | Cliente: {cliente}\n\n"
+        f"{contenido_col_L or '-'}\n\n"
+        f"COMENTARIO CC: {comentario_cc or '-'}"
+    )
 
     try:
         bot.send_message(chat_id, mensaje)
     except Exception as e:
-        # No romper el flujo de aprobaciones si hay un problema con Telegram
         print(f"[enviar_notificacion_resolucion_cc] Error al enviar mensaje a {chat_id}: {e}")
+        from tools.tools_monitoreo import notificar_error_a_monitoreo
+        notificar_error_a_monitoreo(e, "enviar_notificacion_resolucion_cc")
 
 
 def modificar_compra_id_aprobaciones(celda,sheet_aprobaciones=sheet_aprobaciones):

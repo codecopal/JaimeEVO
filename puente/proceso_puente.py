@@ -27,6 +27,7 @@ from tools.tools_resumenes import (
 )
 from tools.tools_datos import depurar_dict
 from tools.tools_tgrm import define_inline_markup
+from tools.tools_monitoreo import notificar_error_a_monitoreo
 from tools.tools_tiempo import get_actual_time
 from tools.tools_imagenes import convertir_base64_a_imagen, leer_texto_base64
 from tools.tools_gpt import lectura_gpt_instrucciones_tt_ars
@@ -1089,49 +1090,59 @@ def procesar_aprobacion(data_json, adonde, comentario_cc, comentario_grupo):
 
 
 def procesar_desaprobacion(data_json, comentario_cc):
-
-    operador = data_json["operador"]
-    cuenta_cliente = data_json["cliente"]
-    print(f"El cliente es {cuenta_cliente}")
-
-    for operacion in data_json["comanda"]:
-     
-        if operacion["operacion"] == "CHEQUES":
-            editar_mensaje_generico(data_json, f"• STATUS APROBACION CC [DESAPROBADO{uncheck}]")
-
-        if operacion["operacion"] == "TURNO":
-
-            if operacion["detalles"]["sucursal"] == "Esmeralda":
-                mensaje_grupo_turnos = bot.edit_message_text(
-                    operacion["detalles"]["operacion"]["ID"],
-                    turno_esmeralda_tesoreria_group_id,
-                    generar_resumen_operacion_turno(
-                        operador, cuenta_cliente, operacion["detalles"]
-                    )
-                    + "\n- STATUS APROBACION CC [ DESAPROBADO"
-                    + uncheck
-                    + "]",
-                )
-            elif operacion["detalles"]["sucursal"] == "Rio 400":
-                mensaje_grupo_turnos = bot.edit_message_text(
-                    operacion["detalles"]["operacion"]["ID"],
-                    turno_rio2_tesoreria_group_id,
-                    generar_resumen_operacion_turno(
-                        operador, cuenta_cliente, operacion["detalles"]
-                    )
-                    + "\n- STATUS APROBACION CC [ DESAPROBADO"
-                    + uncheck
-                    + "]",
-                )
-        else:
-            print(data_json)
-            bot.send_message(
-                body_group_id,
-                generar_resumen(operador, cuenta_cliente, data_json)
-                + "\n- STATUS APROBACION CC [ CANCELADO"
-                + uncheck
-                + "]",
-            )
+    pass  # Código deshabilitado debajo
+    # operador = data_json["operador"]
+    # cuenta_cliente = data_json["cliente"]
+    # print(f"El cliente es {cuenta_cliente}")
+    #
+    # for operacion in data_json["comanda"]:
+    #     if operacion["operacion"] == "CHEQUES":
+    #         try:
+    #             editar_mensaje_generico(data_json, f"• STATUS APROBACION CC [DESAPROBADO{uncheck}]")
+    #         except Exception as e:
+    #             print(f"[procesar_desaprobacion] No se pudo editar mensaje CHEQUES: {e}")
+    #             notificar_error_a_monitoreo(e, "procesar_desaprobacion CHEQUES")
+    #
+    #     if operacion["operacion"] == "TURNO":
+    #         try:
+    #             if operacion["detalles"]["sucursal"] == "Esmeralda":
+    #                 bot.edit_message_text(
+    #                     operacion["detalles"]["operacion"]["ID"],
+    #                     turno_esmeralda_tesoreria_group_id,
+    #                     generar_resumen_operacion_turno(
+    #                         operador, cuenta_cliente, operacion["detalles"]
+    #                     )
+    #                     + "\n- STATUS APROBACION CC [ DESAPROBADO"
+    #                     + uncheck
+    #                     + "]",
+    #                 )
+    #             elif operacion["detalles"]["sucursal"] == "Rio 400":
+    #                 bot.edit_message_text(
+    #                     operacion["detalles"]["operacion"]["ID"],
+    #                     turno_rio2_tesoreria_group_id,
+    #                     generar_resumen_operacion_turno(
+    #                         operador, cuenta_cliente, operacion["detalles"]
+    #                     )
+    #                     + "\n- STATUS APROBACION CC [ DESAPROBADO"
+    #                     + uncheck
+    #                     + "]",
+    #                 )
+    #         except Exception as e:
+    #             print(f"[procesar_desaprobacion] No se pudo editar mensaje TURNO: {e}")
+    #             notificar_error_a_monitoreo(e, "procesar_desaprobacion TURNO")
+    #     else:
+    #         print(data_json)
+    #         try:
+    #             bot.send_message(
+    #                 body_group_id,
+    #                 generar_resumen(operador, cuenta_cliente, data_json)
+    #                 + "\n- STATUS APROBACION CC [ DESAPROBADO"
+    #                 + uncheck
+    #                 + "]",
+    #             )
+    #         except Exception as e:
+    #             print(f"[procesar_desaprobacion] No se pudo enviar mensaje a body_group_id: {e}")
+    #             notificar_error_a_monitoreo(e, "procesar_desaprobacion body_group_id")
 
 
 def procesar_cancelacion(data_json, adonde, comentario_cc, comentario_grupo):
@@ -1142,37 +1153,48 @@ def procesar_cancelacion(data_json, adonde, comentario_cc, comentario_grupo):
 
     for operacion in data_json["comanda"]:
         if operacion["operacion"] == "CHEQUES":
-            editar_mensaje_generico(data_json, f"• STATUS APROBACION CC [CANCELADO{uncheck}]")
+            try:
+                editar_mensaje_generico(data_json, f"• STATUS APROBACION CC [CANCELADO{uncheck}]")
+            except Exception as e:
+                print(f"[procesar_cancelacion] No se pudo editar mensaje CHEQUES: {e}")
+                notificar_error_a_monitoreo(e, "procesar_cancelacion CHEQUES")
         if operacion["operacion"] == "TURNO":
-
-            if operacion["detalles"]["sucursal"] == "Esmeralda":
-                mensaje_grupo_turnos = bot.edit_message_text(
-                    operacion["detalles"]["operacion"]["ID"],
-                    turno_esmeralda_tesoreria_group_id,
-                    generar_resumen_operacion_turno(
-                        operador, cuenta_cliente, operacion["detalles"]
+            try:
+                if operacion["detalles"]["sucursal"] == "Esmeralda":
+                    bot.edit_message_text(
+                        operacion["detalles"]["operacion"]["ID"],
+                        turno_esmeralda_tesoreria_group_id,
+                        generar_resumen_operacion_turno(
+                            operador, cuenta_cliente, operacion["detalles"]
+                        )
+                        + "\n- STATUS APROBACION CC [ CANCELADO"
+                        + uncheck
+                        + "]",
                     )
-                    + "\n- STATUS APROBACION CC [ CANCELADO"
-                    + uncheck
-                    + "]",
-                )
-            elif operacion["detalles"]["sucursal"] == "Rio 400":
-                mensaje_grupo_turnos = bot.edit_message_text(
-                    operacion["detalles"]["operacion"]["ID"],
-                    turno_rio2_tesoreria_group_id,
-                    generar_resumen_operacion_turno(
-                        operador, cuenta_cliente, operacion["detalles"]
+                elif operacion["detalles"]["sucursal"] == "Rio 400":
+                    bot.edit_message_text(
+                        operacion["detalles"]["operacion"]["ID"],
+                        turno_rio2_tesoreria_group_id,
+                        generar_resumen_operacion_turno(
+                            operador, cuenta_cliente, operacion["detalles"]
+                        )
+                        + "\n- STATUS APROBACION CC [ CANCELADO"
+                        + uncheck
+                        + "]",
                     )
-                    + "\n- STATUS APROBACION CC [ CANCELADO"
-                    + uncheck
-                    + "]",
-                )
+            except Exception as e:
+                print(f"[procesar_cancelacion] No se pudo editar mensaje TURNO: {e}")
+                notificar_error_a_monitoreo(e, "procesar_cancelacion TURNO")
 
         else:
-            bot.send_message(
-                body_group_id,
-                generar_resumen(operador, cuenta_cliente, data_json)
-                + "\n- STATUS APROBACION CC [ CANCELADO"
-                + uncheck
-                + "]",
-            )
+            try:
+                bot.send_message(
+                    body_group_id,
+                    generar_resumen(operador, cuenta_cliente, data_json)
+                    + "\n- STATUS APROBACION CC [ CANCELADO"
+                    + uncheck
+                    + "]",
+                )
+            except Exception as e:
+                print(f"[procesar_cancelacion] No se pudo enviar mensaje a body_group_id: {e}")
+                notificar_error_a_monitoreo(e, "procesar_cancelacion body_group_id")
