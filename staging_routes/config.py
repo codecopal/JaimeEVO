@@ -64,11 +64,11 @@ def get_required_env(key: str) -> str:
 
 # Función helper para variables de entorno opcionales
 def get_optional_env(key: str, default: str = '') -> str:
-    """Obtiene una variable de entorno opcional, retorna default si no existe"""
+    """Obtiene una variable de entorno opcional, retorna default si no existe. Elimina espacios."""
     value = os.getenv(key)
     if value is None or value == '':
         return default
-    return value
+    return value.strip()
 
 # Variables de entorno
 ENVIRONMENT = get_required_env('ENVIRONMENT')
@@ -118,6 +118,7 @@ COMEX_4_GROUP_ID = get_optional_env('COMEX_4_GROUP_ID', '-1002577316393')
 BODY_GROUP_ID = get_optional_env('BODY_GROUP_ID', '-635784161')
 STATS_ID = get_optional_env('STATS_ID', '-4640647412')
 ALERTA_CUENTA_CORRIENTE_NUEVA_OPERACION = get_optional_env('ALERTA_CUENTA_CORRIENTE_NUEVA_OPERACION', '-4833739558')
+NOTIFICACIONES_CC_GROUP_ID = get_optional_env('NOTIFICACIONES_CC_GROUP_ID', '')
 
 # Google Sheets - Service Account Directory
 SERVICE_ACCOUNT_DIR_ENV = get_required_env('SERVICE_ACCOUNT_DIR')

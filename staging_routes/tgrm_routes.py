@@ -22,6 +22,7 @@ from staging_routes.config import (
     BODY_GROUP_ID,
     STATS_ID,
     ALERTA_CUENTA_CORRIENTE_NUEVA_OPERACION,
+    NOTIFICACIONES_CC_GROUP_ID,
 )
 
 #Telegram API keys
@@ -88,6 +89,8 @@ comex_4_group_id = COMEX_4_GROUP_ID
 body_group_id = BODY_GROUP_ID
 stats_id = STATS_ID
 alerta_cuenta_corriente_nueva_operacion = ALERTA_CUENTA_CORRIENTE_NUEVA_OPERACION
+# ID del grupo NOTIFICACIONES CC (sin espacios); el bot debe ser miembro del grupo
+notificaciones_cc_group_id = (NOTIFICACIONES_CC_GROUP_ID or "").strip()
 
 # Monitoreo de errores (staging: -5105182825)
 monitoreo_errores_group_id = '-5105182825'

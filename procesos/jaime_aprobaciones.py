@@ -26,7 +26,12 @@ from staging_routes.tgrm_routes import *
 from staging_routes.vars import *
 
 #Herramientas de conexion a planillas
-from tools_planillas.tools_aprobaciones import obtener_db_aprobaciones,modificar_spreadsheet_aprobaciones,imprimir_comanda_desde_string
+from tools_planillas.tools_aprobaciones import (
+    obtener_db_aprobaciones,
+    modificar_spreadsheet_aprobaciones,
+    imprimir_comanda_desde_string,
+    enviar_notificacion_resolucion_cc,
+)
 
 #Herramientas puente hacia circuito operativo
 from puente.proceso_puente import procesar_aprobacion,procesar_desaprobacion,procesar_cancelacion
@@ -98,15 +103,18 @@ while True:
                   # Actualiza el mensaje en el grupo con el status
                 #editar_mensaje_generico(datos, "• STATUS APROBACION CC [✅]")
                 procesar_aprobacion(datos, adonde, comentario_op, comentario_grupo)
+                enviar_notificacion_resolucion_cc("101", datos)
                 modificar_spreadsheet_aprobaciones(f"S{numero_registro}", [0])
                 modificar_spreadsheet_aprobaciones(f"T{numero_registro}", ["APROBADO"])
             elif protocolo == '102':
                 procesar_desaprobacion(datos,comentario_op)
+                enviar_notificacion_resolucion_cc("102", datos)
                 modificar_spreadsheet_aprobaciones(f"S{numero_registro}",[0])
                 modificar_spreadsheet_aprobaciones(f"T{numero_registro}",["DESAPROBADO"])
-            
+
             elif protocolo == '103':
                 procesar_cancelacion(datos,adonde,comentario_op,comentario_grupo)
+                enviar_notificacion_resolucion_cc("103", datos)
                 modificar_spreadsheet_aprobaciones(f"S{numero_registro}",[0])
                 modificar_spreadsheet_aprobaciones(f"T{numero_registro}",["CANCELADO"])
 

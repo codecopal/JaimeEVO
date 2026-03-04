@@ -119,7 +119,45 @@ def modificar_spreadsheet_aprobaciones(range,value,sheet_aprobaciones=sheet_apro
     print(f"[modificar_spreadsheet_aprobaciones] Modificando Google Sheet ID: {SAMPLE_SPREADSHEET_ID_APROBACIONES} - Rango: {range}")
     page_aprobaciones = sheet_aprobaciones.worksheet("PLANILLA CENTRAL CREDITOS")
     page_aprobaciones.update(range,[value])
-    
+
+
+def enviar_notificacion_resolucion_cc(protocolo: str, datos: dict) -> None:
+    """
+    Envía al grupo NOTIFICACIONES CC un mensaje con el resultado de la resolución
+    (aprobado / desaprobado / cancelado) con el ícono correspondiente.
+    No hace nada si NOTIFICACIONES_CC_GROUP_ID no está configurado en .env.
+    El bot debe ser miembro del grupo para que Telegram acepte el envío.
+    """
+    from staging_routes.tgrm_routes import bot, notificaciones_cc_group_id
+
+    chat_id = (notificaciones_cc_group_id or "").strip()
+    if not chat_id:
+        return
+
+    operador = datos.get("operador", "")
+    cliente = datos.get("cliente", "")
+
+    if protocolo == "101":
+        icono = check
+        estado = "APROBADO"
+    elif protocolo == "102":
+        icono = uncheck
+        estado = "DESAPROBADO"
+    elif protocolo == "103":
+        icono = uncheck
+        estado = "CANCELADO"
+    else:
+        return
+
+    mensaje = f"{icono} {estado}\nOperador: {operador} | Cliente: {cliente}"
+
+    try:
+        bot.send_message(chat_id, mensaje)
+    except Exception as e:
+        # No romper el flujo de aprobaciones si hay un problema con Telegram
+        print(f"[enviar_notificacion_resolucion_cc] Error al enviar mensaje a {chat_id}: {e}")
+
+
 def modificar_compra_id_aprobaciones(celda,sheet_aprobaciones=sheet_aprobaciones):
     print(f"[modificar_compra_id_aprobaciones] Modificando Google Sheet ID: {SAMPLE_SPREADSHEET_ID_APROBACIONES} - Celda: {celda}")
     page_aprobaciones = sheet_aprobaciones.worksheet("PLANILLA CENTRAL CREDITOS")
